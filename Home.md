@@ -15,10 +15,23 @@ Toetatud featuurid:
 - ..
 
 Kasutamine:
-- https://msdn.microsoft.com/en-us/library/windows/desktop/aa376214(v=vs.85).aspx
+- CNG
+  - https://msdn.microsoft.com/en-us/library/windows/desktop/aa376210(v=vs.85).aspx
+  - Vista/Server 2008 and onwards
+- CryptoAPI
+  - https://msdn.microsoft.com/en-us/library/windows/desktop/aa380256%28v=vs.85%29.aspx ?
+
 
 Puudused:
-- vale pin mitte kuvamine enne sisestust
+- Minidriver ise (sõltuvalt versioonist)
+  - ...
+- Minidriver läbi CNG
+  - ...
+- Minidriver läbi CAPI
+  - ...
+
+Liigutada:
+- PIN lukus mitte kuvamine enne sisestust
 - UI keele muutmine
 - UI lisainfo kuvamine
 
