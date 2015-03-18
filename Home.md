@@ -4,11 +4,13 @@ Minidraiver EstEID (kõik versioonid) jaoks.
 - MS spetsifikatsioon: https://msdn.microsoft.com/en-us/library/windows/hardware/dn631754%28v=vs.85%29.aspx
 - Implementeeritud: versioon 7 ?
 
+
 Toetatud platvormid:
 - Windows XX .. YY
+- minidraiveri versioonid vs opsüsteemi versioonid, erindid
 - Erindid
 
-Toetatud featuurid:
+Toetatud featuurid (vajadusel seos MD speki versiooniga):
 - pinpad
 - räsid
 - UX
@@ -29,8 +31,10 @@ Puudused:
   - ...
 - Minidriver läbi CAPI
   - ...
+- Ehitamine
+  - miks pole static ?
 
-Liigutada:
+Liigutada õigesse kohta:
 - PIN lukus mitte kuvamine enne sisestust
 - UI keele muutmine
 - UI lisainfo kuvamine
