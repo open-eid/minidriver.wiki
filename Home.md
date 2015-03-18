@@ -14,7 +14,7 @@ Toetatud featuurid (vajadusel seos MD speki versiooniga):
 - pinpad
 - räsid
 - UX
-- ..
+- erindid
 
 Kasutamine:
 - CNG
