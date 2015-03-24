@@ -20,6 +20,7 @@ Toetatud platvormid:
 Toetatud featuurid (vajadusel seos MD speki versiooniga):
 - pinpad
 - räsid
+  - MD5, SHA1, SHA_224, SHA_256, SHA_384, SHA_512
 - UX
 - erindid
 
