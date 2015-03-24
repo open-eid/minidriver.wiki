@@ -2,12 +2,19 @@ Minidraiver EstEID (kõik versioonid) jaoks.
 
 Üldist:
 - MS spetsifikatsioon: https://msdn.microsoft.com/en-us/library/windows/hardware/dn631754%28v=vs.85%29.aspx
-- Implementeeritud: versioon 7 ?
+- Implementeeritud: versioon 6. 
 
 
 Toetatud platvormid:
-- Windows XX .. YY
-- minidraiveri versioonid vs opsüsteemi versioonid, erindid
+- Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
+- 3.7.0.787
+  - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
+- 3.8.0.1119 
+  - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
+  - lisatud 3.5 kaardi tugi
+  - lisatud pinpad lugejate tugi
+- 3.10.0.1160
+  - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
 - Erindid
 
 Toetatud featuurid (vajadusel seos MD speki versiooniga):
