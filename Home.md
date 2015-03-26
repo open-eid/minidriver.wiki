@@ -22,9 +22,8 @@ Toetatud featuurid (vajadusel seos MD speki versiooniga):
 - räsid
   - MD5, SHA1, SHA_224, SHA_256, SHA_384, SHA_512
 - UX
- - Logging / Debuging in minidriver
-    To turn on minidriver logging set SMARTCARDPP_DEBUG enviroment variable and set it`s value to 1.
-    Log file will be written to users temp folder.
+ - Logging / Debuging and other usefull stuff in minidriver
+    https://github.com/open-eid/smartcardpp/wiki
  - Set currently used spec version
    With this you can control wich minidriver spec is in use. Supported 5, 6, 7
  - Turn on test mode
