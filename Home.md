@@ -41,7 +41,8 @@ Kasutamine:
 
 Puudused:
 - Minidriver ise (sõltuvalt versioonist)
-  - ...
+  - PIN lukus mitte kuvamine enne sisestust (kõik versioonid). Works as designed. Limited by CNG architecture.
+  - UI keele muutmine. Control Panel\Clock, Language, and Region\Region and Language\Formats\Format. Supported en-US, ru-RU, et-EE formats
 - Minidriver läbi CNG
   - ...
 - Minidriver läbi CAPI
@@ -50,8 +51,6 @@ Puudused:
   - miks pole static ?
 
 Liigutada õigesse kohta:
-- PIN lukus mitte kuvamine enne sisestust
-- UI keele muutmine
 - UI lisainfo kuvamine
 
 Mis rakendus kuidas läheneb:
