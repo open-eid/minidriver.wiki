@@ -39,7 +39,7 @@ Kasutamine:
   - https://msdn.microsoft.com/en-us/library/windows/desktop/aa380256%28v=vs.85%29.aspx ?
 
 
-Puudused:
+Puudused ja implementation notes:
 - Minidriver ise (sõltuvalt versioonist)
   - PIN lukus mitte kuvamine enne sisestust (kõik versioonid). Works as designed. Limited by CNG architecture.
   - UI keele muutmine. Control Panel\Clock, Language, and Region\Region and Language\Formats\Format. Supported en-US, ru-RU, et-EE formats
