@@ -49,6 +49,7 @@ Puudused ja implementation notes:
   - Minidraiver ei vähenda liiga lühikese pin2 korral loendurit. PIN värtuse konroll asub funktsiooni alguses, nii et veakood SCARD_W_WRONG_CHV tagastatakse kohe, ja PINi valideerimis käsk kaardini ei jõua. (IB-3837)
   - Rohitab API monitor näitab et mõnikord SCardEndTransaction tagastab veakoodi SCARD_E_NOT_TRANSACTED, mida võib ignereerida. (IB-3900)
   - Google Chrome crashes when running in Windows 8 Mode (Metro mode). IB-3520
+  - Windows whole package installer uninstalls also minidriver but atrfilter remains IB-3174
 - Minidriver läbi CNG
   - ...
 - Minidriver läbi CAPI
