@@ -4,13 +4,13 @@ Minidraiver EstEID (kõik versioonid) jaoks.
 - MS spetsifikatsioon: https://msdn.microsoft.com/en-us/library/windows/hardware/dn631754%28v=vs.85%29.aspx
 - Implementeeritud: versioon 5, 6, 7. 
 
-ATRFilter
-Install ATR FILTER Driver
+# ATRFilter
+## Install ATR FILTER Driver
 
 To create an installation application that will add this service as an upper filter for all smartcard readers {50DD5230-BA8A-11D1-BF5D-0000F805F530}, see this MSDN article:
 http://msdn.microsoft.com/en-us/library/ms791322.aspx
 
-Automatically install ATR Filter Driver on Windows 7 x86
+## Automatically install ATR Filter Driver on Windows 7 x86
 
     Right-click atrfilter/x86/atrfiltr.inf and select Install
     Reconnect your smart card reader
