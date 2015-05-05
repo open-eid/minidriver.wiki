@@ -19,8 +19,8 @@ http://msdn.microsoft.com/en-us/library/ms791322.aspx
     Desired output:
 
 SERVICE_NAME: atrfiltr
-               TYPE : 1 KERNEL_DRIVER
-               STATE : 4 RUNNING (STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
+TYPE : 1 KERNEL_DRIVER
+STATE : 4 RUNNING (STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
                WIN32_EXIT_CODE : 0 (0x0)
                SERVICE_EXIT_CODE : 0 (0x0)
                CHECKPOINT : 0x0
@@ -153,6 +153,8 @@ Kasutamine:
 - CryptoAPI
   - https://msdn.microsoft.com/en-us/library/windows/desktop/aa380256%28v=vs.85%29.aspx ?
 
+Diagnostics
+- To verify installation of minidriver open Command Prompt and run C:\Windows\System32\certutil -scinfo command.
 
 Puudused ja implementation notes:
 - Minidriver ise (sõltuvalt versioonist)
