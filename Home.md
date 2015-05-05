@@ -18,13 +18,13 @@ http://msdn.microsoft.com/en-us/library/ms791322.aspx
     Execute sc query atrfiltr
     Desired output:
 
-SERVICE_NAME: atrfiltr
-TYPE : 1 KERNEL_DRIVER
-STATE : 4 RUNNING (STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
-               WIN32_EXIT_CODE : 0 (0x0)
-               SERVICE_EXIT_CODE : 0 (0x0)
-               CHECKPOINT : 0x0
-               WAIT_HINT : 0x0
+* SERVICE_NAME: atrfiltr
+* TYPE : 1 KERNEL_DRIVER
+* STATE : 4 RUNNING (STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
+* WIN32_EXIT_CODE : 0 (0x0)
+* SERVICE_EXIT_CODE : 0 (0x0)
+* CHECKPOINT : 0x0
+* WAIT_HINT : 0x0
 
 ### Automatically install ATR Filter Driver on Windows 7 x64
 
@@ -37,13 +37,12 @@ Note: to bypass x64 system driver signature verification feature refer to this m
     Desired output:
 
 SERVICE_NAME: atrfiltr
-                           TYPE : 1 KERNEL_DRIVER
-                           STATE : 4 RUNNING
-                                                        (STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
-                            WIN32_EXIT_CODE : 0 (0x0)
-                            SERVICE_EXIT_CODE : 0 (0x0)
-                            CHECKPOINT : 0x0
-                            WAIT_HINT : 0x0
+* TYPE : 1 KERNEL_DRIVER
+* STATE : 4 RUNNING (STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
+* WIN32_EXIT_CODE : 0 (0x0)
+* SERVICE_EXIT_CODE : 0 (0x0)
+* CHECKPOINT : 0x0
+* WAIT_HINT : 0x0
 
 ### To manually add driver service:
 
@@ -60,22 +59,21 @@ Note: you still need to disable driver signature verification in case of x64 sys
     Desired output should be
 
 SERVICE_NAME: atrfiltr
-                TYPE : 1 KERNEL_DRIVER
-                STATE : 4 RUNNING
-                                                (STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
-                WIN32_EXIT_CODE : 0 (0x0)
-                SERVICE_EXIT_CODE : 0 (0x0)
-                CHECKPOINT : 0x0
-                WAIT_HINT : 0x0
+* TYPE : 1 KERNEL_DRIVER
+* STATE : 4 RUNNING (STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
+* WIN32_EXIT_CODE : 0 (0x0)
+* SERVICE_EXIT_CODE : 0 (0x0)
+* CHECKPOINT : 0x0
+* WAIT_HINT : 0x0
 
 ### Check if scfilter is not in use sc query scfilter
 SERVICE_NAME: scfilter
-                TYPE : 1 KERNEL_DRIVER
-                STATE : 1 STOPPED
-                WIN32_EXIT_CODE : 1077 (0x435)
-                SERVICE_EXIT_CODE : 0 (0x0)
-                CHECKPOINT : 0x0
-                WAIT_HINT : 0x0
+* TYPE : 1 KERNEL_DRIVER
+* STATE : 1 STOPPED
+* WIN32_EXIT_CODE : 1077 (0x435)
+* SERVICE_EXIT_CODE : 0 (0x0)
+* CHECKPOINT : 0x0
+* WAIT_HINT : 0x0
 
 ### Toetatud platvormid:
 - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
