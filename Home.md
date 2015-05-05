@@ -77,7 +77,7 @@ SERVICE_NAME: scfilter
                 CHECKPOINT : 0x0
                 WAIT_HINT : 0x0
 
-Toetatud platvormid:
+### Toetatud platvormid:
 - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
 - 3.7.0.787
   - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
@@ -89,7 +89,7 @@ Toetatud platvormid:
   - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
 - Erindid
 
-Toetatud featuurid (vajadusel seos MD speki versiooniga):
+### Toetatud featuurid (vajadusel seos MD speki versiooniga):
 - pinpad
 - räsid
   - MD5, SHA1, SHA_224, SHA_256, SHA_384, SHA_512
@@ -103,7 +103,7 @@ Toetatud featuurid (vajadusel seos MD speki versiooniga):
    Set testmode value in key HKEY_LOCAL_MACHINE\Software\SK\EstEIDMinidriver to 1.
 - erindid
 
-Implemented API
+### Implemented API
 
     DllMain
     CardAcquireContext
@@ -126,7 +126,7 @@ Implemented API
     CardRSADecrypt
     CardSignData
 	
-Not Implimented API
+### Not Implimented API
 
     CardDeleteContainer
     CardUnblockPin
@@ -146,17 +146,17 @@ Not Implimented API
     CardDeauthenticate
     CardDeauthenticateEx
 
-Kasutamine:
+### Kasutamine:
 - CNG
   - https://msdn.microsoft.com/en-us/library/windows/desktop/aa376210(v=vs.85).aspx
   - Vista/Server 2008 and onwards
 - CryptoAPI
   - https://msdn.microsoft.com/en-us/library/windows/desktop/aa380256%28v=vs.85%29.aspx ?
 
-Diagnostics
+### Diagnostics
 - To verify installation of minidriver open Command Prompt and run C:\Windows\System32\certutil -scinfo command.
 
-Puudused ja implementation notes:
+### Puudused ja implementation notes:
 - Minidriver ise (sõltuvalt versioonist)
   - PIN lukus mitte kuvamine enne sisestust (kõik versioonid). Works as designed. Limited by CNG architecture. (IB-2069)
   - UI keele muutmine. Control Panel\Clock, Language, and Region\Region and Language\Formats\Format. Supported en-US, ru-RU, et-EE formats
