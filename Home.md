@@ -19,13 +19,12 @@ http://msdn.microsoft.com/en-us/library/ms791322.aspx
     Desired output:
 
 SERVICE_NAME: atrfiltr
-                            TYPE : 1 KERNEL_DRIVER
-                            STATE : 4 RUNNING
-                                                          (STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
-                           WIN32_EXIT_CODE : 0 (0x0)
-                           SERVICE_EXIT_CODE : 0 (0x0)
-                           CHECKPOINT : 0x0
-                           WAIT_HINT : 0x0
+               TYPE : 1 KERNEL_DRIVER
+               STATE : 4 RUNNING (STOPPABLE, NOT_PAUSABLE, IGNORES_SHUTDOWN)
+               WIN32_EXIT_CODE : 0 (0x0)
+               SERVICE_EXIT_CODE : 0 (0x0)
+               CHECKPOINT : 0x0
+               WAIT_HINT : 0x0
 
 ### Automatically install ATR Filter Driver on Windows 7 x64
 
