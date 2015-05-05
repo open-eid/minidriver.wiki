@@ -5,12 +5,12 @@ Minidraiver EstEID (kõik versioonid) jaoks.
 - Implementeeritud: versioon 5, 6, 7. 
 
 ATRFilter
-1. Install ATR FILTER Driver
+Install ATR FILTER Driver
 
 To create an installation application that will add this service as an upper filter for all smartcard readers {50DD5230-BA8A-11D1-BF5D-0000F805F530}, see this MSDN article:
 http://msdn.microsoft.com/en-us/library/ms791322.aspx
 
-1.1 Automatically install ATR Filter Driver on Windows 7 x86
+Automatically install ATR Filter Driver on Windows 7 x86
 
     Right-click atrfilter/x86/atrfiltr.inf and select Install
     Reconnect your smart card reader
@@ -26,7 +26,7 @@ SERVICE_NAME: atrfiltr
                            SERVICE_EXIT_CODE : 0 (0x0)
                            CHECKPOINT : 0x0
                            WAIT_HINT : 0x0
-1.2 Automatically install ATR Filter Driver on Windows 7 x64
+Automatically install ATR Filter Driver on Windows 7 x64
 
 Note: to bypass x64 system driver signature verification feature refer to this manual
 
@@ -45,7 +45,7 @@ SERVICE_NAME: atrfiltr
                             CHECKPOINT : 0x0
                             WAIT_HINT : 0x0
 
-1.3 To manually add driver service:
+To manually add driver service:
 
 Note: you still need to disable driver signature verification in case of x64 system
 
