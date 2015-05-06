@@ -96,6 +96,7 @@ For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
   - Rohitab API monitor näitab et mõnikord SCardEndTransaction tagastab veakoodi SCARD_E_NOT_TRANSACTED, mida võib ignereerida. (IB-3900)
   - Google Chrome crashes when running in Windows 8 Mode (Metro mode). IB-3520
   - Windows whole package installer uninstalls also minidriver but atrfilter remains IB-3174
+  - First installation on clean computer from MS Update does not require reboot and therefore some functions are not working properly which are related to atrfilter until reboot is done (IB-1856)
 - Minidriver läbi CNG
   - ...
 - Minidriver läbi CAPI
