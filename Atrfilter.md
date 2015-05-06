@@ -1,10 +1,10 @@
-ATRFilter
+**Install ATR FILTER Driver**
 
-Install ATR FILTER Driver
+Atrfilter is using code from sample https://support.microsoft.com/en-us/kb/981665
 
 To create an installation application that will add this service as an upper filter for all smartcard readers {50DD5230-BA8A-11D1-BF5D-0000F805F530}, see this MSDN article: http://msdn.microsoft.com/en-us/library/ms791322.aspx
 
-Automatically install ATR Filter Driver on Windows 7 x86
+**Automatically install ATR Filter Driver on Windows 7 x86**
 
 Right-click atrfilter/x86/atrfiltr.inf and select Install
 Reconnect your smart card reader
