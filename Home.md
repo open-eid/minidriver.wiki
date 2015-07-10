@@ -1,36 +1,36 @@
-# Minidraiver EstEID (kõik versioonid) jaoks.
+# Minidriver for EstEID ID-cards (all versions)
 
-Üldist:
-- MS spetsifikatsioon: https://msdn.microsoft.com/en-us/library/windows/hardware/dn631754%28v=vs.85%29.aspx
-- Implementeeritud: versioon 5, 6, 7. 
+Background:
+- MS specification: https://msdn.microsoft.com/en-us/library/windows/hardware/dn631754%28v=vs.85%29.aspx
+- Implemented: versions 5, 6, 7. 
 
 For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
 
-### Toetatud platvormid:
+### Supported platforms:
 - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
 - 3.7.0.787
   - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
 - 3.8.0.1119 
   - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
-  - lisatud 3.5 kaardi tugi
-  - lisatud pinpad lugejate tugi
+  - added support for v3.5 cards
+  - added support for pinpad readers 
 - 3.10.0.1160
   - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
-- Erindid
+- Exceptions
 
-### Toetatud featuurid (vajadusel seos MD speki versiooniga):
+### Supported features (references to MD specification have been added where necessary):
 - pinpad
-- räsid
+- hash algorithms
   - MD5, SHA1, SHA_224, SHA_256, SHA_384, SHA_512
 - UX
- - Logging / Debuging and other usefull stuff in minidriver
+ - Logging / Debugging and other useful stuff in minidriver
     https://github.com/open-eid/smartcardpp/wiki
  - Set currently used spec version
-   With this you can control wich minidriver spec is in use. Supported 5, 6, 7
+   With this you can control which minidriver spec is in use. Supported 5, 6, 7
  - Turn on test mode
    This will disable PIN change and PIN unblock functions.
    Set testmode value in key HKEY_LOCAL_MACHINE\Software\SK\EstEIDMinidriver to 1.
-- erindid
+- Exceptions
 
 ### Implemented API
 
@@ -75,7 +75,7 @@ For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
     CardDeauthenticate
     CardDeauthenticateEx
 
-### Kasutamine:
+### Usage:
 - CNG
   - https://msdn.microsoft.com/en-us/library/windows/desktop/aa376210(v=vs.85).aspx
   - Vista/Server 2008 and onwards
@@ -85,7 +85,7 @@ For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
 ### Diagnostics
 - To verify installation of minidriver open Command Prompt and run C:\Windows\System32\certutil -scinfo command.
 
-### Puudused ja implementation notes:
+### Known issues and implementation notes:
 - Minidriver ise (sõltuvalt versioonist)
   - PIN lukus mitte kuvamine enne sisestust (kõik versioonid). Works as designed. Limited by CNG architecture. (IB-2069)
   - UI keele muutmine. Control Panel\Clock, Language, and Region\Region and Language\Formats\Format. Supported en-US, ru-RU, et-EE formats
