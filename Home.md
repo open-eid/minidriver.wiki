@@ -84,12 +84,3 @@ For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
 
 ### Diagnostics
 - To verify installation of minidriver open Command Prompt and run C:\Windows\System32\certutil -scinfo command.
-
-
-
-Mis rakendus kuidas läheneb:
-- IE
-- Chrome
-- allkirja plugin
-- outlook
-- schannel ?
