@@ -25,6 +25,7 @@ For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
 - UX
  - Logging / Debugging and other useful stuff in minidriver
     https://github.com/open-eid/smartcardpp/wiki
+ - Logging in RDP session written in Server to %TEMP% smartcardpp.log
  - Set currently used spec version
    With this you can control which minidriver spec is in use. Supported 5, 6, 7
  - Turn on test mode
