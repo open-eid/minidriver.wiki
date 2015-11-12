@@ -88,6 +88,6 @@ For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
 
 ### Testing unsigned driver
 Run in CMD with administrator rights:
-    bcdedit.exe -set loadoptions DDISABLE_INTEGRITY_CHECKS
-    bcdedit.exe -set TESTSIGNING ON
+`    bcdedit.exe -set loadoptions DDISABLE_INTEGRITY_CHECKS`
+`    bcdedit.exe -set TESTSIGNING ON`
 Restart windows
