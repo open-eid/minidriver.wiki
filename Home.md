@@ -85,3 +85,9 @@ For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
 
 ### Diagnostics
 - To verify installation of minidriver open Command Prompt and run C:\Windows\System32\certutil -scinfo command.
+
+### Testing unsigned driver
+Run in CMD with administrator rights:
+bcdedit.exe -set loadoptions DDISABLE_INTEGRITY_CHECKS
+bcdedit.exe -set TESTSIGNING ON
+Restart windows
