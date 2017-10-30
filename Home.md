@@ -1,37 +1,29 @@
-# Minidriver for EstEID ID-cards (all versions)
+# Minidriver for EstEID ID-cards
 
 Background:
 - MS specification: https://msdn.microsoft.com/en-us/library/windows/hardware/dn631754%28v=vs.85%29.aspx
-- Implemented: versions 5, 6, 7. 
+- Implemented: version 7. 
 
 For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
 
 ### Supported platforms:
-- Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
-- 3.7.0.787
-  - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
-- 3.8.0.1119 
-  - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
-  - added support for v3.5 cards
-  - added support for pinpad readers 
-- 3.10.0.1160
-  - Windows 7 (x86, x64), Windows 8/8.1 (x86, x64)
-- Exceptions
+- Windows 7 (x86, x64), Windows Server 2008 R2
+- Windows 8.1 (x86, x64), Windows Server 2012, Windows Server 2008 R2
+- Windows 10 (x86, x64), Windows Server 2016
 
 ### Supported features (references to MD specification have been added where necessary):
 - pinpad
+  - Can disabled with registriy key
+```
+[HKEY_LOCAL_MACHINE\SOFTWARE\RIA\minidriver]
+"disablepinpad"=dword:00000001
+[HKEY_LOCAL_MACHINE\SOFTWARE\Wow6432Node\RIA\minidriver]
+"disablepinpad"=dword:00000001
+```
 - hash algorithms
-  - MD5, SHA1, SHA_224, SHA_256, SHA_384, SHA_512
-- UX
- - Logging / Debugging and other useful stuff in minidriver
-    https://github.com/open-eid/smartcardpp/wiki
- - Logging in RDP session written in Server to %TEMP% smartcardpp.log
- - Set currently used spec version
-   With this you can control which minidriver spec is in use. Supported 5, 6, 7
- - Turn on test mode
-   This will disable PIN change and PIN unblock functions.
-   Set testmode value in key HKEY_LOCAL_MACHINE\Software\SK\EstEIDMinidriver to 1.
-- Exceptions
+  - SHA1, SHA-256, SHA-384, SHA-512
+- Logging can be enabled by creating esteidcm.log file to user %TEMP% folder
+  - Logging in RDP session written in Server to %TEMP% esteidcm.log
 
 ### Implemented API
 
@@ -80,7 +72,7 @@ For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
 - CNG
   - https://msdn.microsoft.com/en-us/library/windows/desktop/aa376210(v=vs.85).aspx
   - Vista/Server 2008 and onwards
-- CryptoAPI
+- CryptoAPI - ECDSA not supported by CryptoAPI
   - https://msdn.microsoft.com/en-us/library/windows/desktop/aa380256%28v=vs.85%29.aspx ?
 
 ### Diagnostics
