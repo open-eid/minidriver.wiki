@@ -11,7 +11,7 @@ For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
 - Windows 8.1 (x86, x64), Windows Server 2012, Windows Server 2008 R2
 - Windows 10 (x86, x64), Windows Server 2016
 
-### Supported features (references to MD specification have been added where necessary):
+### Supported features:
 - pinpad
   - Can disabled with registriy key
 ```
