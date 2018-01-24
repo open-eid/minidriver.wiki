@@ -13,7 +13,7 @@ For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
 
 ### Supported features:
 - pinpad
-  - Can disabled with registriy key
+  - Can be disabled with creating registriy key's
 ```
 [HKEY_LOCAL_MACHINE\SOFTWARE\RIA\minidriver]
 "disablepinpad"=dword:00000001
