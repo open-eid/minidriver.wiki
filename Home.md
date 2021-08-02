@@ -9,7 +9,7 @@ For ATRFilter see https://github.com/open-eid/minidriver/wiki/Atrfilter
 ### Supported platforms:
 - Windows 8.1 (x86, x64)
 - Windows 10 (x86, x64)
-- Windows Server 2012
+- Windows Server 2012 R2
 - Windows Server 2016
 - Windows Server 2019
 
